@@ -23,10 +23,12 @@
    6. 1 x Paracetamol
    7. 1 x Pregabalina 25
    8. 1 x Prednisona 30
+   9. 1 x Nolotil
 
 2. Migdia:
    1. 1 x Paracetamol
    2. 1 x Pregabalina 25
+   3. 1 x Nolotil
 
 3. Tarda:
    1. (RES)
@@ -37,6 +39,7 @@
    3. 1 x Simvastatina
    4. 1 x Paracetamol
    5. 1 x Pregabalina 75
+   6. 1 x Nolotil
 
 5. Després de sopar:
    1. 1 x Mirtazapina 30
