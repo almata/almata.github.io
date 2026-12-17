@@ -12,7 +12,7 @@
 
 5. A baix de tot poses un bloc on per cada medicament es posi de manera extremadament resumida per a què serveix.
 
-## Contingut
+## Contingut inicial 04/12/2026
 
 1. Matí:
    1. 1 x Omeprazol
@@ -44,3 +44,15 @@
 5. Després de sopar:
    1. 1 x Mirtazapina 30
    2. 1 x Tepazepan
+
+## Canvis posteriors
+
+### Aplicats 10/12
+
+- Pregabalina passa de 25 - 25 - 75 a 75 - 0 - 75
+- Prednisona passa de 1 - 0 - 0 a 1/2 - 0 - 0
+
+### Aplicats 16/12
+
+- Fora prednisona
+- Fora nolotil

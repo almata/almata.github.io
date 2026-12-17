@@ -53,6 +53,19 @@ p {
   border-radius: 8px;
   background: #eee;
 }
+details {
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+summary {
+  color: #216ca1;
+  cursor: pointer;
+}
+details nav {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 8px 0 0;
+}
 time {
   font-weight: 750;
   white-space: nowrap;
