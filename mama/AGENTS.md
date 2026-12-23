@@ -54,5 +54,10 @@
 
 ### Aplicats 16/12
 
-- Fora prednisona
-- Fora nolotil
+- Fora Prednisona
+- Fora Nolotil
+
+### Aplicats 21/12
+
+- Mirtazapina passa de 30 a 45 (durant 1 mes)
+- Fora Trankimazin nit
